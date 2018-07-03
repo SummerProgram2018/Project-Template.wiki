@@ -2,7 +2,7 @@ Welcome to the project-template wiki!
 For these two weeks, we need to translate the idea of your product to a product demo and a solution as well.  
 ##  1.Related docs.  
   To formulate a solution of your product, some docs needs to be done, which includes but not limited to:  
-    * [Soft Requirements Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Requirements-Specification).project vision and scope.   
+    * [Soft Requirements Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Requirements-Specification). project vision and scope.   
     * [Soft Design Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Design-Specification).
   considering the tight schedule, please build up a efficient team first([Team](https://github.com/SummerProgram2018/Project-Template/wiki/Team) and [Roles](https://github.com/SummerProgram2018/Project-Template/wiki/Team-Roles)), for the functions to be implemented, please document them in [Iteration_1](https://github.com/SummerProgram2018/Project-Template/wiki/Iteration_1).  
 
