@@ -1,4 +1,4 @@
-# Iteration 0 - Zero Feature Release
+# Iteration 1
 ### Content
 * [Iteration Goals](#Iteration-Goals)
 * [Team Roles](#Team-Roles)
@@ -28,4 +28,4 @@ Relevant docs. diagrams
 ### Process, Methods & Tools
 
 ## Next Iteration Planning
-- Link to [[Iter1-MVP-XXX]] page
+- Link to [[Iter2]] page
