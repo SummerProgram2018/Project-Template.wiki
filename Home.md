@@ -1,7 +1,7 @@
 Welcome to the project-template wiki!
 For these two weeks, we need to translate the idea of your product to a product demo and a solution as well.  
 1.Related docs.  
-To formulate a solution of your product, some docs needs to be done, which includes but not limited to:
+  To formulate a solution of your product, some docs needs to be done, which includes but not limited to:
     * [Soft Requirements Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Requirements-Specification). 
   project vision and scope.  
     * [Soft Design Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Design-Specification).
