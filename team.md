@@ -20,3 +20,5 @@
 
 We discuss development at our [gitter channel]
 
+References:
+1. [8 core values every team should have](https://techbeacon.com/8-core-values-every-team-should-have)
