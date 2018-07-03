@@ -11,5 +11,5 @@ For these two weeks, we need to translate the idea of your product to a product 
 ## 3. Team & Roles
 Considering the tight schedule, please build up a efficient team first([Team](https://github.com/SummerProgram2018/Project-Template/wiki/Team) and [Roles](https://github.com/SummerProgram2018/Project-Template/wiki/Team-Roles)).
 ## 4. project evaluation  
-* Evaluation will be based on your participation in teamwork and the quality of the work of your team project(50%). 
+* Evaluation will be based on your participation in teamwork and the quality of your daily work(50%). 
 * Finally, a presentation will be delivered on next Friday(Jun 15th) to share topics related to your demo, retrospectives,solutions and teamwork etc(50%). 
