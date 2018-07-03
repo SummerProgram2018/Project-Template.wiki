@@ -1,1 +1,1 @@
-Welcome to the Project-Template wiki!
+Welcome to the project-template wiki!
