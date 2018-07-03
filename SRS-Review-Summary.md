@@ -8,7 +8,7 @@ The SRS review summary should contain the following:
 | 2 |       |
 
 Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
+(alternatively you can open issues at github and label them with SRS.)
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
