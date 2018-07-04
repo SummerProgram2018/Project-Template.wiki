@@ -24,6 +24,10 @@
 
 ## User Stories
 
+| Description:                    |
+|---------------------------------|
+| Acceptance Criteria:      |
+
 ## Other / Non-functioanl Requirements
 ### Environmental Requirements
 ### Hardware Requirements
