@@ -33,6 +33,20 @@ The hardware requirements can be divided into two main categories: the participa
 
 #### Company Client
 ### Additional Requirements
+1. The Primacy of the Public Interest
+You will place the interests of the public above those of personal, business or
+sectional interests.
+2. The Enhancement of Quality of Life
+You will strive to enhance the quality of life of those affected by your work.
+3. Honesty
+You will be honest in your representation of skills, knowledge, services and products.
+4. Competence
+You will work competently and diligently for your stakeholders.
+5. Professional Development
+You will enhance your own professional development, and that of your staff.
+6. Professionalism
+You will enhance the integrity of the ACS and the respect of its members for each
+other.
 
 ## User Interface Prototype
 
