@@ -33,7 +33,7 @@ The hardware requirements can be divided into two main categories: the participa
 
 #### Company Client
 ### Additional Requirements
-Where requirements are unclear, it may be necessary to make 
+Where requirements are unclear, it may be necessary to make decisions arbitrarily. It is expected that any decision made that affects the project observes and adheres to the ACS Code of Ethics and the China Telecom Corporation Limited Code of Ethics http://www.chinatelecom-h.com/en/cg/pdf/yuangong.pdf
 1. **The Primacy of the Public Interest:**
 You will place the interests of the public above those of personal, business or
 sectional interests.
