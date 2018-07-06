@@ -26,7 +26,9 @@
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements
+The form of the final solution will utilise an IaaS platform such as AWS for the implementation of the database and servers, meaning that environmental requirements are mostly out of scope. It is however expected that any long maintained server infrastructure that is involved in realising the solution be housed according to local laws and best practice standards.
 ### Hardware Requirements
+
 ### Additional Requirements
 
 ## User Interface Prototype
