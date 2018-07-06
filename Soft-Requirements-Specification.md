@@ -24,7 +24,7 @@
 
 ## User Stories
 
-## Other / Non-functioanl Requirements
+## Other / Non-functional Requirements
 ### Environmental Requirements
 ### Hardware Requirements
 ### Additional Requirements
