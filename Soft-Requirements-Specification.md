@@ -7,8 +7,9 @@
 ## Optional: SRS External Document: 
 [link](./se-proj03-srs-template.docx)
 
-## Introduction
-### Goal
+## Introduction  
+<TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.>
+### Goal 
 ### Scope
 ### Glossary
 ### Overview
