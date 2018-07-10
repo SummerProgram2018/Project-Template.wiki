@@ -21,7 +21,7 @@
 ## Documentation
 Relevant docs. diagrams
 
-## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)]
+## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
 
 ## Retrospective
 
