@@ -15,7 +15,7 @@
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-#### Total Estimation
+#### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
 #### Screen shots
 
 ## Documentation
