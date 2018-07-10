@@ -29,7 +29,7 @@
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
-### Hardware Requirements
+### Hardware Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#52-hardware-requirements)]
 #### Participant Client
 #### Company Client
 ### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
