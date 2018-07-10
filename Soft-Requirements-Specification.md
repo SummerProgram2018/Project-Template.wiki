@@ -1,6 +1,6 @@
 # SRS - Software Requirements Specification
 
-### Prototype & Risk Status 
+###  [Risk Status](https://github.com/SummerProgram2018/RevYou/wiki/Risk-Management) 
 
 ###  [[SRS-Review-Summary]]
 
