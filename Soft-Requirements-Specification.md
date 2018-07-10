@@ -11,8 +11,9 @@
 [TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.]  
 ### Goal [[ref](https://impact.zewo.ch/en/impact/step1_define_objectives/project_goal)][[example1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#21-goal)]
 [A project goal describes the projects impact: the long-term effects that should (also) be triggered. The words “The project will contribute to…” are often used here. This reveals that the intended results at this higher level are in the main not concrete, nor can they be exclusively attributed to this project. The project goal provides the link between the project and its direct effects (project objective), and the overarching goals both within and outside the organisation.]
-### Scope
-### Glossary
+### Scope[[example1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#22-scope)]
+[The features and functions that characterize a product, service, or result.]
+### Glossary[[example1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#23-glossary)]
 ### Overview
 
 ## Use cases
