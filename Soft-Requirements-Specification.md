@@ -17,7 +17,7 @@
 ### Overview
 
 ## Use cases
-### Actor & Stakeholer Table
+### Actor & Stakeholer Table[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#31-actor-and-stakeholder-table)]
 
 ### Main Use-case Diagram
 
@@ -32,7 +32,7 @@
 ### Hardware Requirements
 #### Participant Client
 #### Company Client
-### Additional Requirements
+### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
 ## User Interface Prototype
 
 ## Requirements Table (optional)
