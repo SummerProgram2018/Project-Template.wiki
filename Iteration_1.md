@@ -1,6 +1,6 @@
 # Iteration 1
 ### Content
-* [Iteration Goals](#Iteration-Goals)
+* [Iteration Goals](#iteration-goalsex1)
 * [Team Roles](#Team-Roles)
 * [Task Management](#Task-Management)
 * [Documentation](#Documentation)
