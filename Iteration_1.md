@@ -1,6 +1,6 @@
 # Iteration 1
 ### Content
-* [Iteration Goals](#Iteration-Goals)[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+* [Iteration Goals](#Iteration-Goals)
 * [Team Roles](#Team-Roles)
 * [Task Management](#Task-Management)
 * [Documentation](#Documentation)
@@ -9,7 +9,7 @@
 * [Process, Methods & Tools](Process-Methods--Tools)
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
-## Iteration Goals
+## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
 
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
 
