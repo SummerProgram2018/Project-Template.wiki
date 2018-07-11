@@ -10,13 +10,13 @@
 
 - Course team
 
-## Team Values
+## Team Values[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#53-team-values)]
 
 0. ...
 0. ...
 0. ...
 
-## Team Communication
+## Team Communication[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#54-team-communication)]
 
 We discuss development at our [gitter channel]
 
