@@ -1,7 +1,7 @@
 # Iteration 1
 ### Content
 * [Iteration Goals](#iteration-goalsex1)
-* [Team Roles](##team-rolesex1)
+* [Team Roles](#team-rolesex1)
 * [Task Management](#Task-Management)
 * [Documentation](#Documentation)
 * [Meeting Summaries](#Meeting-Summaries)
