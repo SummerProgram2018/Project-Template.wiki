@@ -2,7 +2,7 @@
 
 ### Process
 We use a hybrid of waterfall and Scrum processes due to the very limited time of this program. 
-### Initial Feature List
+### Initial Feature List[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#initial-feature-list)]
 
 0.
 
@@ -16,7 +16,7 @@ We use a hybrid of waterfall and Scrum processes due to the very limited time of
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 3 | New Team | Low | Diversity will help us overcome problems |
 
-## Development
+## Development[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
 ### Tools
 
