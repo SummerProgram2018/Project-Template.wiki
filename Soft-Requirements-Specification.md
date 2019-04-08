@@ -30,7 +30,7 @@
 #### Post-conditions
 #### Special Requirements
 
-### UC2
+### UC2 Name of usecase
 ### UC........
 ................
 
