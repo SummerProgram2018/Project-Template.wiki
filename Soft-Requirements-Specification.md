@@ -19,13 +19,22 @@
 ## Use cases
 ### Actor & Stakeholer Table[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#31-actor-and-stakeholder-table)]
 
-### Main Use-case Diagram
+### Main Use-case Diagram[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
 
-### UC1
+### UC1 Name of usecase
+#### Brief Description
+#### Actor Brief Descriptions
+#### Preconditions
+#### Basic Flow of Events
+#### Alternative Flows
+#### Post-conditions
+#### Special Requirements
 
 ### UC2
+........
 
-## User Stories
+
+## User Stories[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#43-user-scenario)]
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
