@@ -4,7 +4,7 @@
 
 ###  [[SRS-Review-Summary]]
 
-## Optional: SRS External Document: 
+## Optional: SRS External Document:
 [link](./se-proj03-srs-template.docx)
 
 ## Introduction  
@@ -33,6 +33,6 @@
 #### Participant Client
 #### Company Client
 ### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
-## User Interface Prototype
+## User Interface Prototype[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Design-Specification#wireframes)][[ex2](https://github.com/SummerProgram2018/AdvenShare/wiki#336-wire-frames)]
 
 ## Requirements Table (optional)
