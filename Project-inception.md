@@ -1,7 +1,7 @@
 # Project Inception / Planning Page
 
-### Process
-We use a hybrid of waterfall and Scrum processes due to the very limited time of this program. 
+### Process [[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#21-process)]
+We use a hybrid of waterfall and Scrum processes due to the very limited time of this program.
 ### Initial Feature List[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#initial-feature-list)]
 
 0.
@@ -18,20 +18,18 @@ We use a hybrid of waterfall and Scrum processes due to the very limited time of
 
 ## Development[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
-### Tools
+### Tools[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#tools)]
 
-### Deployment
+### Deployment[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#development)]
 
-### Version Control
+### Version Control[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#version-control)]
 
-### Coding Convention
+### Coding Convention[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#coding-convention)]
 
 ### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
-### Testing Strategy
+### Testing Strategy[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception#testing-strategy)]
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
-
-
