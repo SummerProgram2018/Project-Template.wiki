@@ -21,8 +21,6 @@
 
 ### Persistence
 
-### Non-functional Requirements
-
 #### Security
 
 ### Initial Test Plan (optional)
